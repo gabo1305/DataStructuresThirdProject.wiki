@@ -1,0 +1,1 @@
+### All of the bugs can be found in the Jira project, but here we will mention the most important ones.
