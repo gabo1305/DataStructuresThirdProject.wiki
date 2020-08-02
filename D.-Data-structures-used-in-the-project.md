@@ -31,3 +31,5 @@ The matrix was implemented in minigames as tilemaps.
 A stack is an abstract data type that serves as a collection of elements, with two principal operations: pop and push. **Pop** which removes the element on the top of the stack, **push** add a new element on the top of the stack. Additionally, a **peek** operation may give access to the top without modifying the stack.
 
 ![](https://cdn.iconscout.com/icon/free/png-256/stack-overflow-2-569317.png)
+
+![](https://revistadigital.inesem.es/informatica-y-tics/files/2017/03/Sin-t%C3%ADtulo-1.png)
