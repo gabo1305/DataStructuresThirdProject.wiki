@@ -32,4 +32,8 @@ A stack is an abstract data type that serves as a collection of elements, with t
 
 ![](https://cdn.iconscout.com/icon/free/png-256/stack-overflow-2-569317.png)
 
+## Graph
+
+A graph is a pictorial representation of a set of objects where some pairs of objects are connected by links. The interconnected objects are represented by points termed as vertices, and the links that connect the vertices are called edges.
+Formally, a graph is a pair of sets (V, E), where V is the set of vertices and E is the set of edges, connecting the pairs of vertices. 
 ![](https://revistadigital.inesem.es/informatica-y-tics/files/2017/03/Sin-t%C3%ADtulo-1.png)
