@@ -1,3 +1,22 @@
+# Trees
+
+### What is a tree?
+Trees are data structures used for locating specific keys from within a set. In order for a tree to function as a search tree, the key for each node must be greater than any keys in subtrees on the right.
+A tree consists of nodes connected by edges. Nodes are represented as circles and the edges as lines connecting the circles.
+A tree is one of the fundamental data storage structures used in programming. It combines the advantages of an ordered array and a linked list.
+
+![](https://yourbasic.org/algorithms/tree.png)
+
+## Binary tree
+A Binary Search Tree is a node-based data structure where each node contains a key and two subtrees, the left and right. For all nodes, the left subtree's key must be less than the node's key, and the right subtree's key must be greater than the node's key. These subtrees must all qualify as binary search trees.
+
+## Splay tree
+A splay tree is a **self-balancing binary search tree** with the additional property that recently accessed elements are quick to access again. It performs basic operations such as insertion, look-up, and removal in O(log n) amortized time. For many sequences of non-random operations, splay trees perform better than other search trees, even when the specific pattern of the sequence is unknown.
+
+## AVL tree
+An AVL tree is a **self-balancing binary search tree**. In an AVL tree, the heights of the two-child subtrees of any node differ by at most one; if at any time they differ by more than one, rebalancing is done to restore this property. Lookup, insertion, and deletion all take O(log n) time in both the average and worst cases. Insertions and deletions may require the tree to be rebalanced by one or more tree rotations.
+
+
 ## Linked Lists
 Linked lists are data structures where each element (node) is a separate object and no necessarily adjacent in memory. The linked lists used in "Datos party" contain T type objects, that way these were generics. These nodes contain a data field reference to another node. This is how the nodes are linked. 
 
