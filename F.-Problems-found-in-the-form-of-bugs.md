@@ -4,5 +4,5 @@ Some bugs were found in the purchase notifications and obtain a price, when the 
 ### Bug when showing the stations
 At the beginning the stations did not appear, fixed by changing configurations in sigma
 
-##3 Bug showing distances 
+### Bug showing distances 
 This error has not been fixed
