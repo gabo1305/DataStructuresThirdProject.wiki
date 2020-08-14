@@ -14,4 +14,4 @@ It gets the information from a tree and returns a list of the information it had
 
 ### insertion(X): add a new element X to the set. 
 
-###deletion(X): remove element X from the set.
+### deletion(X): remove element X from the set.
