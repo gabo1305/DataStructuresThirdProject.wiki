@@ -9,3 +9,9 @@ It creates a web client that is capable of requesting information from a server 
 
 ### InOrder, PreOrder and PostOrder
 It gets the information from a tree and returns a list of the information it had inside in order, pre-order and post-order. 
+***
+###search(X): given an element X, known as a search key, find it within the set or say it is not. 
+
+###insertion(X): add a new element X to the set. 
+
+###deletion(X): remove element X from the set.
