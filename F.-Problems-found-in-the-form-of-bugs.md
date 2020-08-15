@@ -9,3 +9,6 @@ This error has not been fixed, but an alternative was created to have that funct
 
 ### Bug with nodes
 an error occurred if an event was created, deleted and created again, in this it could not be added routes, the problem was solved with a small change, it was an error with a "-" sign
+
+### Bug when trying to purchase a ticket to a nonexistent route.
+When we tried to purchase a ticket to a nonexistent route without pressing F5 beforehand chrome saved some references and crashes our page.
