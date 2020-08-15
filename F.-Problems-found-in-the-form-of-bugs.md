@@ -6,3 +6,6 @@ At the beginning the stations did not appear, fixed by changing configurations i
 
 ### Bug showing distances 
 This error has not been fixed
+
+### Bug with nodes
+an error occurred if an event was created, deleted and created again, in this it could not be added routes, the problem was solved with a small change, it was an error with a "-" sign
