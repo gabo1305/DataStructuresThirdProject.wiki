@@ -12,3 +12,6 @@ an error occurred if an event was created, deleted and created again, in this it
 
 ### Bug when trying to purchase a ticket to a nonexistent route.
 When we tried to purchase a ticket to a nonexistent route without pressing ctrl+F5 beforehand chrome saved some references and crashes our page.
+
+### Bug when trying to purchase a ticket to a new added station
+You can purchase the ticket after adding a second route to the new station
