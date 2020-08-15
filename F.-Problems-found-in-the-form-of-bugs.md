@@ -5,7 +5,7 @@ Some bugs were found in the purchase notifications and obtain a price, when the 
 At the beginning the stations did not appear, fixed by changing configurations in sigma
 
 ### Bug showing distances 
-This error has not been fixed
+This error has not been fixed, but an alternative was created to have that functionality
 
 ### Bug with nodes
 an error occurred if an event was created, deleted and created again, in this it could not be added routes, the problem was solved with a small change, it was an error with a "-" sign
